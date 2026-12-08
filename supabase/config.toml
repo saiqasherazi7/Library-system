@@ -1,0 +1,4 @@
+project_id = "jnuwzxaiadnsezaffeel"
+
+[functions.gemini-scan]
+verify_jwt = false
